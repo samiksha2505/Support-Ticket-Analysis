@@ -1,0 +1,16 @@
+Category,Urgency,Total_Tickets
+Account,High,3
+Account,Low,4
+Account,Medium,3
+Network,High,4
+Network,Low,3
+Network,Medium,3
+Payment,High,3
+Payment,Low,3
+Payment,Medium,4
+Software,High,3
+Software,Low,3
+Software,Medium,4
+Technical,High,4
+Technical,Low,3
+Technical,Medium,3

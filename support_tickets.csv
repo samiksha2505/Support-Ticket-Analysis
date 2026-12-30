@@ -1,0 +1,51 @@
+Ticket_ID,Customer_Name,Category,Urgency,Description
+T001,Rahul,Technical,High,Unable to log in
+T002,Priya,Payment,Medium,Payment not completed
+T003,Amit,Account,Low,Account password issue
+T004,Sneha,Network,High,Internet connection problem
+T005,Rohan,Software,Medium,Application not working
+T006,Neha,Technical,Low,Unable to log in
+T007,Arjun,Payment,High,Payment not completed
+T008,Pooja,Account,Medium,Account password issue
+T009,Karan,Network,Low,Internet connection problem
+T010,Anjali,Software,High,Application not working
+T011,Rahul,Technical,Medium,Unable to log in
+T012,Priya,Payment,Low,Payment not completed
+T013,Amit,Account,High,Account password issue
+T014,Sneha,Network,Medium,Internet connection problem
+T015,Rohan,Software,Low,Application not working
+T016,Neha,Technical,High,Unable to log in
+T017,Arjun,Payment,Medium,Payment not completed
+T018,Pooja,Account,Low,Account password issue
+T019,Karan,Network,High,Internet connection problem
+T020,Anjali,Software,Medium,Application not working
+T021,Rahul,Technical,Low,Unable to log in
+T022,Priya,Payment,High,Payment not completed
+T023,Amit,Account,Medium,Account password issue
+T024,Sneha,Network,Low,Internet connection problem
+T025,Rohan,Software,High,Application not working
+T026,Neha,Technical,Medium,Unable to log in
+T027,Arjun,Payment,Low,Payment not completed
+T028,Pooja,Account,High,Account password issue
+T029,Karan,Network,Medium,Internet connection problem
+T030,Anjali,Software,Low,Application not working
+T031,Rahul,Technical,High,Unable to log in
+T032,Priya,Payment,Medium,Payment not completed
+T033,Amit,Account,Low,Account password issue
+T034,Sneha,Network,High,Internet connection problem
+T035,Rohan,Software,Medium,Application not working
+T036,Neha,Technical,Low,Unable to log in
+T037,Arjun,Payment,High,Payment not completed
+T038,Pooja,Account,Medium,Account password issue
+T039,Karan,Network,Low,Internet connection problem
+T040,Anjali,Software,High,Application not working
+T041,Rahul,Technical,Medium,Unable to log in
+T042,Priya,Payment,Low,Payment not completed
+T043,Amit,Account,High,Account password issue
+T044,Sneha,Network,Medium,Internet connection problem
+T045,Rohan,Software,Low,Application not working
+T046,Neha,Technical,High,Unable to log in
+T047,Arjun,Payment,Medium,Payment not completed
+T048,Pooja,Account,Low,Account password issue
+T049,Karan,Network,High,Internet connection problem
+T050,Anjali,Software,Medium,Application not working
