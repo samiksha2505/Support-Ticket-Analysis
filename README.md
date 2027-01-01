@@ -38,3 +38,10 @@ This project analyzes 50 fictional customer support tickets using Python and Pan
 
 ## Learning Outcomes
 Learned Python functions, file handling, Pandas DataFrames, CSV operations and data analysis.
+
+
+### Samiksha Chavan
+
+I am an AI & Data Science student interested in Python,
+Machine Learning, Artificial Intelligence, and Data Analytics.
+I enjoy learning new technologies and building practical projects.
